@@ -1,0 +1,125 @@
+body {
+    background-color: #f1f0f0;
+}
+
+.home {
+    background-image: url(imgs/imgs/bg.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    filter: brightness(0.4);
+    background-color: black;
+
+
+}
+
+
+
+.navbar {
+    transition: all 0.5s;
+}
+
+.scrolled-nav {
+    background-color: white;
+    box-shadow: 0 0 0.01cm;
+
+}
+
+.navbar a {
+    color: white;
+}
+
+.navbar_text {
+    color: black;
+}
+
+.counter {
+    background-image: url(img/img/counters-bg.jpg);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+
+#imag-hover {
+    transition: transform .2s;
+}
+
+#imag-hover:hover {
+
+    transform: scale(1.04);
+}
+
+.title1 {
+    font: size 4.5rem;
+    font-weight: 600;
+}
+
+.icon1 {
+    position: relative;
+    height: 70px;
+    width: 70px;
+    text-decoration: none;
+    box-sizing: border-box;
+    background-color: hsl(0, 0%, 82%);
+    border-radius: 50%;
+    border: 4px;
+    color: black;
+
+}
+
+.icon2 {
+    position: relative;
+    height: 50px;
+    width: 50px;
+    text-decoration: none;
+    box-sizing: border-box;
+    background-color: hsl(0, 0%, 82%);
+    border-radius: 50%;
+    border: 4px;
+    color: black;
+
+}
+
+.i1::before,
+.i5::before {
+    position: absolute;
+    z-index: 1;
+    left: 20%;
+    top: 50%;
+    transform: translate(-50, -50);
+}
+
+
+.i4::before,
+.i6::before,
+.i3::before,
+.i2::before {
+    position: absolute;
+    z-index: 1;
+    left: 25%;
+    top: 50%;
+    transform: translate(-50, -50);
+}
+
+
+
+.icon1:hover::after {
+    transform: scale(5.0);
+    opacity: 0;
+}
+
+.icon1:hover {
+    color: white;
+    background-color: black;
+    transition: all 0.1s;
+}
+
+.icon2:hover::after {
+    transform: scale(5.0);
+    opacity: 0;
+}
+
+
+.icon2:hover {
+    color: white;
+    background-color: black;
+    transition: all 0.1s;
+}
